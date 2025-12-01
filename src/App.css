@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0f0f0f;
+  color: #fff;
+}
+
+.navbar {
+  background: #ff6b35;
+  padding: 20px;
+  text-align: center;
+}
+
+.navbar h1 {
+  margin: 0;
+}
+
+.list-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.country-card {
+  background: #1a1a1a;
+  border-radius: 16px;
+  padding: 20px;
+  width: 180px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.country-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(255, 107, 53, 0.5);
+}
+
+.flag {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.detail-container {
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.flag-large {
+  width: 50%;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.btn-back {
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  background: #17a2b8;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-back:hover {
+  background: #138496;
+}
+
+@media (max-width: 768px) {
+  .flag-large { width: 80%; }
+  .country-card { width: 45%; }
+}

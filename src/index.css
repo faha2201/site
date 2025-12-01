@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f0f0f;
+    color: #fff;
+}
+
+.app-container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
